@@ -123,6 +123,6 @@ scripts/deploy-backend.sh && scripts/run-pipeline.sh && scripts/deploy-frontend.
 
 ## Team
 
-Team **Jhadu uthao Parth**: Vividh Yadav (lead), Prashun Raj, Adarsh Raj, Rishi Agarwal.
+Team **Jhadu uthao Parth**: [Vividh Yadav](https://vividhdesign.github.io/) (lead), Prashun Raj, Adarsh Raj, Rishi Agarwal.
 
 MIT licensed. Fire data: NASA FIRMS. Weather: Open-Meteo. Map: © OpenStreetMap contributors, Amazon Location Service / HERE.
